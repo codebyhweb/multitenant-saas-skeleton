@@ -1,0 +1,21 @@
+{
+  "name": "codebyhweb/multitenant-saas-node",
+  "version": "1.0.0",
+  "description": "Multi-tenant SaaS skeleton: tenant resolution, scoped queries, and per-tenant isolation — with tests that prove one tenant cannot read another's data.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test --test-reporter=spec test/*.test.ts"
+  },
+  "keywords": ["multi-tenant", "saas", "tenant-isolation", "row-level-security"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
